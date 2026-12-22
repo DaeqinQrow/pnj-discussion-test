@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="PNJDialogueData" format=3 uid="uid://cen6523c65eeh"]
+
+[ext_resource type="Texture2D" uid="uid://bbw8cqfigr61o" path="res://icon.svg" id="1_dgbw0"]
+[ext_resource type="Script" uid="uid://bxvvmg1v238xu" path="res://Scripts/Ressources/pnj_data_res.gd" id="1_lx2ut"]
+
+[resource]
+script = ExtResource("1_lx2ut")
+pnj_name = "Albert"
+intro_image_path = ExtResource("1_dgbw0")
+metadata/_custom_type_script = "uid://bxvvmg1v238xu"
